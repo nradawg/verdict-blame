@@ -1,0 +1,17 @@
+{
+  "name": "verdict-blame",
+  "version": "0.1.0",
+  "description": "Decision records that name the decisive detector, the concurring ones, and the ones that never ran, instead of collapsing a detector chain into one boolean and one order-dependent reason.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["attribution", "detectors", "moderation", "guardrails", "audit", "provenance"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/verdict-blame.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
